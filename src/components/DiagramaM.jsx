@@ -1,27 +1,31 @@
 import { useEffect, useRef } from "react";
 import { motion as Motion, useScroll, useTransform } from "framer-motion";
 import { useTranslation } from "react-i18next";
+import {
+  ArrowRight,
+  MessageCircle,
+  Monitor,
+  Palette,
+  Smartphone,
+  Target,
+  TrendingUp,
+} from "lucide-react";
 import style from "../styles/DiagramaM.module.css";
+import Destacado from "./Destacado";
+
+// Mismo orden que diagrama.services en los archivos de idioma
+const SERVICE_ICONS = [
+  Monitor,
+  MessageCircle,
+  TrendingUp,
+  Palette,
+  Target,
+  Smartphone,
+];
 
 const DiagramaM = () => {
   const { t } = useTranslation();
   const services = t("diagrama.services", { returnObjects: true }) || [];
-  const serviceIcons = [
-    "/services/icon-web.webp",
-    "/services/icon-comunicacion.webp",
-    "/services/icon-marketing.webp",
-    "/services/icon-identidad.webp",
-    "/services/icon-estrategia.webp",
-    "/services/icon-app.webp",
-  ];
-  const servicePhotos = [
-    "/services/ph-web.webp",
-    "/services/ph-comunicacion.webp",
-    "/services/ph-marketing.webp",
-    "/services/ph-identidad.webp",
-    "/services/ph-estrategia.webp",
-    "/services/ph-app.webp",
-  ];
 
   const hScrollRef = useRef(null);
   const trackRef = useRef(null);
@@ -69,42 +73,34 @@ const DiagramaM = () => {
       <section ref={hScrollRef} className={style.hScrollSection}>
         <div className={style.hSticky}>
           <Motion.div ref={trackRef} style={{ x }} className={style.hTrack}>
-            {services.map((service, index) => (
-              <div key={index} className={style.serviceCard}>
-                <img
-                  loading="lazy"
-                  className={style.cardPhoto}
-                  src={servicePhotos[index]}
-                  alt=""
-                />
-                <div className={style.cardShade} />
-                <p className={style.cardNumber}>
-                  {String(index + 1).padStart(2, "0")}
-                </p>
-                <div className={style.cardIcon}>
-                  <img src="./left.webp" className={style.arrowIcon} alt="icon" />
-                </div>
-                <div className={style.cardContent}>
-                  <div className={style.titleRow}>
-                    <img
-                      loading="lazy"
-                      className={style.serviceIcon}
-                      src={serviceIcons[index]}
-                      alt=""
-                    />
-                    <h3 className={style.serviceTitleDescription}>
-                      {service.title}
-                    </h3>
-                  </div>
+            {services.map((service, index) => {
+              const Icon = SERVICE_ICONS[index] ?? Monitor;
+              return (
+                <div key={index} className={style.serviceCard}>
+                  <Icon
+                    className={style.serviceIcon}
+                    strokeWidth={1.4}
+                    aria-hidden="true"
+                  />
+                  <h3 className={style.serviceTitleDescription}>
+                    {service.title}
+                  </h3>
                   <p className={style.serviceDescription}>
                     {service.description}
                   </p>
+                  <ArrowRight
+                    className={style.cardArrow}
+                    strokeWidth={1.6}
+                    aria-hidden="true"
+                  />
                 </div>
-              </div>
-            ))}
+              );
+            })}
           </Motion.div>
         </div>
       </section>
+
+      <Destacado />
 
       {/* Marquee */}
       <div className={style.marqueeWrapper}>

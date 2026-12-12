@@ -71,7 +71,6 @@ function Footer() {
             <a href="#">{t("footer.home")}</a>
             <a href="#qué-hacemos">{t("footer.whatWeDo")}</a>
             <a href="#portafolio">{t("footer.portfolio")}</a>
-            <a href="#nuestro-equipo">{t("footer.team")}</a>
             <a href="#contacto">{t("footer.contact")}</a>
             <Link to="/ask">{t("footer.faq")}</Link>
           </div>

@@ -19,7 +19,6 @@ function Nav() {
         { key: 'whatWeDo', path: '#qué-hacemos' },
         { key: 'services', path: '#consulta-nuestros-servicios' },
         { key: 'portfolio', path: '#portafolio' },
-        { key: 'team', path: '#nuestro-equipo' },
         { key: 'faq', path: '#ask' },
         { key: 'pricing', route: '/pricing' },
     ];

@@ -15,7 +15,16 @@
     "viewServices": "View services",
     "feature1": "Strategic design",
     "feature2": "Professional development",
-    "feature3": "Digital growth"
+    "feature3": "Digital growth",
+    "heroEyebrow": "Ideas that become products",
+    "heroTitle1": "Software, design and",
+    "heroTitle2": "technology",
+    "heroTitle3": "for",
+    "heroTitle4": "what's next",
+    "heroText": "At CODEX® we build apps and platforms that drive businesses, brands and people. We combine strategy, design and technology to create real, scalable products with impact.",
+    "heroCta": "View projects",
+    "heroList": ["Apps", "Websites", "SaaS", "Integrations", "AI"],
+    "heroTagline": "For companies that want to leverage their technology"
   },
   "wedo": {
     "title1": "WHAT",
@@ -176,6 +185,14 @@
     "buildButton": "Let’s build it!",
     "fullPortfolio": "see our full portfolio"
   },
+  "featured": {
+    "eyebrow": "Featured project",
+    "title": "Barber App®",
+    "text": "A management platform for barbershops that simplifies appointments, cash register, inventory and loyalty. Technology and design at the service of those who grow their business.",
+    "cta": "View full case",
+    "shotLabel": "Open the Barber App website",
+    "tagline": "Services that drive real businesses."
+  },
   "team": {
     "textContact": "BUILD YOUR WEBSITE WITH",
     "textContact2": "CODEX CORPORATION & BUSINESS",
@@ -246,17 +263,17 @@
       "features1": ["Templates", "Responsive", "Basic SEO", "Some animations"],
       "descT1": "*does not include backend",
 
-      "price2": "$500 - $1100",
+      "price2": "$500 - $1,100 USD",
       "desc2": "Corporate website",
       "features2": ["Semi-custom design", "Forms", "Blog", "Advanced SEO"],
       "descT2": "*does not include backend",
 
-      "price3": "$1400 - $2500",
+      "price3": "$1,400 - $2,500 USD",
       "desc3": "E-commerce website",
       "features3": ["Shop system", "Payments", "SEO Pro", "Animations"],
       "descT3": "*includes backend",
 
-      "price4": "$1360 - $6800",
+      "price4": "$1,360 - $6,800 USD",
       "desc4": "Custom website",
       "features4": [
         "Full customization",
@@ -269,7 +286,7 @@
       "descT4": "*includes backend"
     },
     "mobile": {
-      "price1": "$7000 - $20000+",
+      "price1": "$7,000 - $20,000+ USD",
       "desc1": "Custom mobile app (Android & iOS)",
       "features1": [
         "Tailored design",

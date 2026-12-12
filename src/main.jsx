@@ -18,9 +18,11 @@ import Reveal from "./components/Reveal";
 import ScrollToTop from "./components/ScrollToTop";
 import Mantenimiento from "./components/Mantenimiento";
 
-// ⚠️ MODO MANTENIMIENTO: true = muestra solo la pantalla de mantenimiento.
+// ⚠️ MODO MANTENIMIENTO: true = el sitio publicado muestra solo la pantalla de mantenimiento.
 // Poné false y volvé a deployar para mostrar el sitio normal.
-const MANTENIMIENTO = true;
+// En desarrollo local (npm run dev) siempre se ve el sitio completo.
+const MANTENIMIENTO_EN_PRODUCCION = true;
+const MANTENIMIENTO = MANTENIMIENTO_EN_PRODUCCION && import.meta.env.PROD;
 
 // Rutas secundarias con code-splitting: no cargan hasta que se visitan
 const Pricing = lazy(() => import("./components/Pricing"));

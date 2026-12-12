@@ -15,7 +15,16 @@
     "viewServices": "Ver servicios",
     "feature1": "Diseño estratégico",
     "feature2": "Desarrollo profesional",
-    "feature3": "Crecimiento digital"
+    "feature3": "Crecimiento digital",
+    "heroEyebrow": "Ideas que se convierten en productos",
+    "heroTitle1": "Software, diseño y",
+    "heroTitle2": "tecnología",
+    "heroTitle3": "para",
+    "heroTitle4": "lo que viene",
+    "heroText": "En CODEX® desarrollamos aplicaciones y plataformas que impulsan negocios, marcas y personas. Combinamos estrategia, diseño y tecnología para crear productos reales, escalables y con impacto.",
+    "heroCta": "Ver proyectos",
+    "heroList": ["Apps", "Webs", "SaaS", "Integraciones", "IA"],
+    "heroTagline": "Para empresas que quieran apalancar su tecnología"
   },
   "wedo": {
     "title1": "¿QUE",
@@ -179,6 +188,14 @@
     "buildButton": "Construyámoslo",
     "fullPortfolio": "conoce nuestro portafolio completo"
   },
+  "featured": {
+    "eyebrow": "Proyecto destacado",
+    "title": "Barber App®",
+    "text": "Una plataforma de gestión para barberías que simplifica turnos, caja, inventario y fidelización. Tecnología y diseño al servicio de los que hacen crecer su negocio.",
+    "cta": "Ver caso completo",
+    "shotLabel": "Abrir el sitio de Barber App",
+    "tagline": "Servicios que impulsan negocios reales."
+  },
   "team": {
     "textContact": "CONSTRUÍ TU SITIO WEB CON",
     "textContact2": "CODEX CORPORTION & BUSINESS",
@@ -254,7 +271,7 @@
       ],
       "descT1": "*no incluye backend",
 
-      "price2": "$500 - $1100",
+      "price2": "$500 - $1.100 USD",
       "desc2": "Sitio web corporativo",
       "features2": [
         "Diseño semi-personalizado",
@@ -264,12 +281,12 @@
       ],
       "descT2": "*no incluye backend",
 
-      "price3": "$1400 - $2500",
+      "price3": "$1.400 - $2.500 USD",
       "desc3": "Sitio web e-commerce",
       "features3": ["Sistema de tienda", "Pagos", "SEO Pro", "Animaciones"],
       "descT3": "*incluye backend",
 
-      "price4": "$1360 - $6800",
+      "price4": "$1.360 - $6.800 USD",
       "desc4": "Sitio web personalizado",
       "features4": [
         "Personalización total",
@@ -282,7 +299,7 @@
       "descT4": "*incluye backend"
     },
     "mobile": {
-      "price1": "$7000 - $20000+",
+      "price1": "$7.000 - $20.000+ USD",
       "desc1": "Aplicación móvil personalizada (Android & iOS)",
       "features1": [
         "Diseño a medida",

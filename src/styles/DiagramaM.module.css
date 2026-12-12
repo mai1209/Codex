@@ -63,7 +63,7 @@
 .hScrollSection {
   position: relative;
   /* mas alto = recorrido horizontal mas lento */
-  height: 380vh;
+  height: 300vh;
   z-index: 1;
 }
 
@@ -78,161 +78,74 @@
 
 .hTrack {
   display: flex;
-  gap: 2rem;
+  gap: 1.25rem;
   padding: 0 6rem;
   will-change: transform;
 }
 
+/* CARD DE SERVICIO: icono, titulo, descripcion y flecha */
 .serviceCard {
-  width: clamp(320px, 32vw, 470px);
-  height: min(58vh, 480px);
-  min-height: 22rem;
+  width: clamp(300px, 27vw, 420px);
+  height: clamp(16rem, 44vh, 22rem);
   flex-shrink: 0;
-  background: var(--color-glass);
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
-  border: 1px solid var(--color-border);
-  border-radius: 24px;
-  padding: 2.5rem;
   display: flex;
   flex-direction: column;
-  justify-content: flex-end;
-  transition: all 0.5s cubic-bezier(0.23, 1, 0.32, 1);
-  position: relative;
-  overflow: hidden;
-  box-shadow: 0.5px 0.5px 10px #ff149146;
-}
-
-.cardNumber {
-  position: absolute;
-  top: 1.6rem;
-  left: 2.2rem;
-  font-family: "Menda", sans-serif;
-  font-weight: 500;
-  font-size: 3.2rem;
-  color: var(--color-crimson);
-  opacity: 0.9;
-  z-index: 2;
-  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.65);
+  align-items: flex-start;
+  padding: 2rem 2rem 1.75rem;
+  border: 1px solid transparent;
+  border-radius: 28px;
+  background: #262626;
+  transition:
+    transform 0.4s cubic-bezier(0.23, 1, 0.32, 1),
+    border-color 0.4s ease,
+    background-color 0.4s ease;
 }
 
 .serviceCard:hover {
-  transform: translateY(-10px);
+  transform: translateY(-8px);
   border-color: var(--color-crimson);
-  box-shadow:
-    0 20px 40px rgba(0, 0, 0, 0.4),
-    0 0 20px var(--glow-color);
-}
-
-/* Efecto de luz interna al hacer hover */
-.serviceCard::before {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: 0;
-  z-index: 1;
-  width: 100%;
-  height: 100%;
-  background: radial-gradient(
-    circle at top left,
-    var(--glow-color),
-    transparent 70%
-  );
-  opacity: 0;
-  transition: opacity 0.5s ease;
-}
-
-.serviceCard:hover::before {
-  opacity: 1;
-}
-
-.cardContent {
-  position: relative;
-  z-index: 2;
-}
-
-/* Foto de fondo con degradé de abajo hacia arriba */
-.cardPhoto {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  z-index: 0;
-  transition: transform 0.6s cubic-bezier(0.23, 1, 0.32, 1);
-}
-
-.serviceCard:hover .cardPhoto {
-  transform: scale(1.06);
-}
-
-.cardShade {
-  position: absolute;
-  inset: 0;
-  z-index: 1;
-  background: linear-gradient(
-    to top,
-    #1c1c1c 8%,
-    rgba(28, 28, 28, 0.92) 32%,
-    rgba(28, 28, 28, 0.45) 62%,
-    rgba(28, 28, 28, 0.12) 100%
-  );
-}
-
-.titleRow {
-  display: flex;
-  align-items: center;
-  gap: 0.8rem;
-  margin-bottom: 1rem;
-}
-
-.titleRow .serviceTitleDescription {
-  margin-bottom: 0;
+  background: #2b2b2b;
 }
 
 .serviceIcon {
-  width: 42px;
-  height: 42px;
+  width: 2.5rem;
+  height: 2.5rem;
   flex-shrink: 0;
+  color: #fff;
 }
 
 .serviceTitleDescription {
-  font-family: "Menda", sans-serif;
-  font-size: 1.8rem;
+  margin: 2rem 0 0;
   color: #fff;
-  margin-bottom: 1rem;
+  font-family: "Archivo", sans-serif;
+  font-weight: 500;
+  font-size: 1.5rem;
+  line-height: 1.15;
 }
 
 .serviceDescription {
-  font-size: 0.95rem;
+  margin: 0.75rem 0 0;
   color: rgba(255, 255, 255, 0.6);
-  line-height: 1.6;
-  max-width: 90%;
+  font-family: "Archivo", sans-serif;
+  font-size: 1.05rem;
+  line-height: 1.35;
 }
 
-.cardIcon {
-  position: absolute;
-  top: 2rem;
-  right: 2rem;
-  z-index: 2;
-  width: 40px;
-  height: 40px;
-  background: rgba(28, 28, 28, 0.45);
-  border-radius: 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  transition: 0.4s ease;
+.cardArrow {
+  width: 1.75rem;
+  height: 1.75rem;
+  /* margin-top auto: la flecha siempre queda al pie de la card */
+  margin-top: auto;
+  flex-shrink: 0;
+  color: #fff;
+  transition:
+    transform 0.4s cubic-bezier(0.23, 1, 0.32, 1),
+    color 0.4s ease;
 }
 
-.serviceCard:hover .cardIcon {
-  background: var(--color-crimson);
-  transform: rotate(45deg);
-}
-
-.arrowIcon {
-  width: 12px;
-  filter: brightness(0) invert(1);
+.serviceCard:hover .cardArrow {
+  transform: translateX(0.4rem);
+  color: var(--color-crimson);
 }
 
 .marqueeWrapper {
@@ -350,23 +263,19 @@
   .serviceCard {
     width: auto;
     height: auto;
-    min-height: 13rem;
     margin: 0;
-    padding: 1.3rem 1rem;
-    justify-content: flex-end;
-  }
-  .cardNumber {
-    font-size: 1.4rem;
-    top: 1rem;
-    left: 1rem;
+    padding: 1.5rem 1.25rem 1.25rem;
+    border-radius: 22px;
   }
   .serviceIcon {
-    width: 30px;
-    height: 30px;
+    width: 2rem;
+    height: 2rem;
   }
-  .titleRow {
-    gap: 0.6rem;
-    margin-bottom: 0.4rem;
+  .serviceTitleDescription {
+    margin-top: 1.25rem;
+  }
+  .cardArrow {
+    margin-top: 1.25rem;
   }
 
   .title {
